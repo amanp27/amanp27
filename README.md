@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=AMAN%20PRAJAPATI&fontColor=ffffff&fontAlign=50&fontSize=48&animation=fadeIn" />
 
-## AI/ML Engineer • LLM Engineer • Backend AI Developer
+## AI/ML Engineer • Backend AI Developer
 
 Building production-ready AI systems powered by Large Language Models, Retrieval-Augmented Generation (RAG), and scalable backend architectures.
 
